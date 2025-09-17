@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "proyectoFabric", "proyectoFabric\proyectoFabric.csproj", "{CF588396-67FC-4964-90A7-5D1EC4C88B02}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CF588396-67FC-4964-90A7-5D1EC4C88B02}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF588396-67FC-4964-90A7-5D1EC4C88B02}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF588396-67FC-4964-90A7-5D1EC4C88B02}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF588396-67FC-4964-90A7-5D1EC4C88B02}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
