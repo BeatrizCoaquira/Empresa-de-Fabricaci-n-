@@ -1,0 +1,6 @@
+@S5Fabrica_HostAddress = http://localhost:5289
+
+GET {{S5Fabrica_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

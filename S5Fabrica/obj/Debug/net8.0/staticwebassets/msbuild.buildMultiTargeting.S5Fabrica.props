@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\S5Fabrica.props" />
+</Project>
